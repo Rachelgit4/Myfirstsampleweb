@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-image: url(images/Usinglaptop.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(222, 222, 222);
+    padding: 15px 40px;
+}
+.links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.links a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+}
+.links a:hover{
+   color: rgb(146, 151, 151);
+}h1{
+    text-align: center;
+    font-size: 60px;
+    margin-top: 120px;
+}
+.main{
+    text-align: center;
+}
+button{
+    padding: 15px 25px;
+    background-color: #febaff;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 5px;
+}
+.main button:hover{
+    background-color: rgb(255, 220, 252);
+}
+.footer {
+    background-color:  rgb(229, 161, 14);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.main p{
+    font-size: 30px;
+}

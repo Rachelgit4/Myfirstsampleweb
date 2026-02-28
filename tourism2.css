@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+/* ================= NAVBAR ================= */
+.navbar{
+    position:absolute;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:25px 80px;
+    color:white;
+    z-index:10;
+}
+.navbar nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    font-size:14px;
+    letter-spacing:1px;
+}
+.logo{
+    font-weight:600;
+}
+/* ================= HERO ================= */
+.hero{
+    height:100vh;
+    background-image:url("kenya-hero.jpg");
+    background-size:cover;
+    background-position:center;
+    position:relative;
+}
+.overlay{
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:flex-start;
+    padding-left:120px;
+}
+.overlay h1{
+    font-size:70px;
+    letter-spacing:3px;
+}
+.overlay h4{
+    letter-spacing:5px;
+    margin-bottom:10px;
+}
+.overlay p{
+    margin:20px 0;
+    max-width:500px;
+}
+.overlay button{
+    padding:12px 30px;
+    border:none;
+    background:#CD7F32;
+    color:white;
+    cursor:pointer;
+}
+/* ================= EXPERIENCE ================= */
+.experience{
+    text-align:center;
+    padding:50px 30px;
+    background:#1d1d1d;
+}
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:50px;
+}
+.card{
+    width:350px;
+    background: lightgray;
+    padding:0px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-10px);
+}
+.card img{
+    width:100%;
+}
+.card h3{
+    margin:15px 0;
+}
+/* ================= ATTRACTIONS ================= */
+.attraction{
+    display:grid;
+    grid-template-columns: 5% 45% 50%;
+    grid-template-rows: 500px;   /* force exact row height */
+    background:lightgray
+}
+/* Normal layout */
+.attraction .image{
+    grid-column:2;
+    grid-row:1;
+}
+.attraction .text{
+    grid-column:3;
+    grid-row:1;
+}
+/* Reverse layout */
+.attraction.reverse{
+    grid-template-columns: 50% 45% 5%;
+    background:#1d1d1d;
+    color:white;
+}
+.attraction.reverse .text{
+    grid-column:1;
+    grid-row:1;
+}
+.attraction.reverse .image{
+    grid-column:2;
+    grid-row:1;
+}
+/* IMAGE */
+.attraction .image{
+    height:100%;
+    overflow:hidden;
+}
+.attraction .image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+/* TEXT */
+.attraction .text{
+    height:100%;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+/* ================= STATS ================= */
+.stats{
+    background:#1d1d1d;
+    color:white;
+    text-align:center;
+    padding:100px 60px;
+}
+.stat-box{
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    margin-top:50px;
+}
+.stat-box h3{
+    font-size:40px;
+    color:#CD7F32;
+}
+/* ================= CTA ================= */
+.cta{
+    text-align:center;
+    padding:100px;
+    background-image:url("savanna.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+.cta button{
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    background:#CD7F32;
+    color:white;
+    font-size:16px;
+}
+/* ================= FOOTER ================= */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    color:white;
+    font-size:14px;
+}
